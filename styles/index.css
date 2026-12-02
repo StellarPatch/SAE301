@@ -1,0 +1,80 @@
+:root {
+    --primary-bg-color: #FFF8D2;
+}
+
+body {
+    margin: 0px;
+    background: url("../assets/img/background.svg"),
+        var(--primary-bg-color);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+img{
+    height: auto;
+    max-width: 100%;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+
+    .logo{
+        width: 256px;
+    }
+}
+
+form {
+    position: fixed;
+    bottom: 0;
+    left: 50vw;
+
+    width: fit-content;
+    padding: 32px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    input{
+        cursor: pointer;
+    }
+
+    .form_elt {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        label {
+            font-family: inter;
+            font-weight: bold;
+        }
+
+        input[type=text],
+        input[type=password] {
+            background: none;
+            border: none;
+            border-bottom: 2px solid;
+        }
+    }
+
+     input[type=submit]{
+        background: none;
+        border: 1px solid black;
+        padding: 8px;
+        clip-path: polygon(100% 50%, 75% 100%, 25.25% 100%, 0% 50%, 25.25% 0%, 75% 0%);
+     }
+}
+
+@font-face {
+    font-family: inter;
+    src: url("../assets/fonts/Inter/Inter-VariableFont_opsz\,wght.ttf");
+}
+
+@media (max-width: 620px) {
+    body {
+        background-color: lightblue;
+    }
+}
