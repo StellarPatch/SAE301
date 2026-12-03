@@ -1,5 +1,7 @@
 :root {
     --primary-bg-color: #FFF8D2;
+    --white-bg-color: #FFFFFF;
+    --black-bg-color: #000000;
 }
 
 body {
@@ -18,11 +20,13 @@ img{
 header{
     display: flex;
     justify-content: space-between;
-    align-items: center;
     padding: 16px;
 
     .logo{
         width: 256px;
+    }
+    .info{
+        cursor: pointer;
     }
 }
 
@@ -67,6 +71,32 @@ form {
         clip-path: polygon(100% 50%, 75% 100%, 25.25% 100%, 0% 50%, 25.25% 0%, 75% 0%);
      }
 }
+
+.information{
+    position: fixed;
+    width: 20vw;
+    right: 0%;
+    top: 5vh;
+
+    background: rgba(0, 0, 0, 0.67);
+    border-radius: 4px;
+    padding: 24px;
+    color: var(--white-bg-color);
+    font-family: inter;
+    transform: translateX(100%) scaleY(0.1);
+
+    transition: 0.2s ease;
+}
+
+.information.slide{
+        transform: translateX(-25%) scaleY(0.1);
+}
+
+.information.slide.scale{
+    transform: translateX(-25%) scaleY(1);
+}
+
+
 
 @font-face {
     font-family: inter;

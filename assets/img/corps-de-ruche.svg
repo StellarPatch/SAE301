@@ -1,0 +1,14 @@
+<svg width="726" height="467" viewBox="0 0 726 467" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<path d="M227 230L543.5 46.5V267.5L227 450V230Z" fill="#FBBD07"/>
+<path d="M227 230L543.5 46.5V267.5L227 450V230Z" fill="url(#pattern0_31_1785)"/>
+<path d="M535 41.5L543 43H549L223 226V450H215V220.5L535 41.5Z" fill="#372312"/>
+<path d="M546.025 43.0854L544.5 266" stroke-width="6" stroke="#664728"/>
+<path d="M225.025 226L225.5 450.007" stroke-width="6" stroke="#664728"/>
+<path d="M546 263.5L227 447M544.5 45.4999L223.5 228.5" stroke-width="6" stroke="#664728"/>
+<defs>
+<pattern id="pattern0_31_1785" patternUnits="userSpaceOnUse" patternTransform="matrix(7.44 0 0 10.56 381.53 242.97)" preserveAspectRatio="none" viewBox="0 0 31 44" width="1" height="1">
+<g id="pattern0_31_1785_inner">
+<path d="M0 30.5L7.5 9L23.5 0L31 12.5L23.5 35L7.5 44L0 30.5Z" fill="#FFD064"/>
+</g>
+</pattern></defs>
+</svg>

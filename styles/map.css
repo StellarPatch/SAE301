@@ -1,0 +1,30 @@
+:root {
+    --primary-bg-color: #FFF8D2;
+    --secondary-bg-color: #FFD063;
+    --white-bg-color: #FFFFFF;
+    --black-bg-color: #000000;
+}
+
+body {
+    margin: 0px;
+    background:var(--primary-bg-color);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+img{
+    height: auto;
+    max-width: 100%;
+}
+
+.sectionRuche{
+    background: var(--secondary-bg-color);
+    width: 25vw;
+    height: 100vh;
+    padding: 32px;
+}
+
+@font-face {
+    font-family: inter;
+    src: url("../assets/fonts/Inter/Inter-VariableFont_opsz\,wght.ttf");
+}
