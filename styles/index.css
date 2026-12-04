@@ -83,13 +83,13 @@ form {
     padding: 24px;
     color: var(--white-bg-color);
     font-family: inter;
-    transform: translateX(100%) scaleY(0.1);
+    transform: translateX(100%) scaleY(0);
 
     transition: 0.2s ease;
 }
 
 .information.slide{
-        transform: translateX(-25%) scaleY(0.1);
+        transform: translateX(-25%) scaleY(0);
 }
 
 .information.slide.scale{
