@@ -12,20 +12,21 @@ body {
     background-repeat: no-repeat;
 }
 
-img{
+img {
     height: auto;
     max-width: 100%;
 }
 
-header{
+header {
     display: flex;
     justify-content: space-between;
     padding: 16px;
 
-    .logo{
+    .logo {
         width: 256px;
     }
-    .info{
+
+    .info {
         cursor: pointer;
     }
 }
@@ -42,7 +43,7 @@ form {
     flex-direction: column;
     gap: 16px;
 
-    input{
+    input {
         cursor: pointer;
     }
 
@@ -64,15 +65,168 @@ form {
         }
     }
 
-     input[type=submit]{
+    input[type=submit] {
         background: none;
         border: 1px solid black;
         padding: 8px;
         clip-path: polygon(100% 50%, 75% 100%, 25.25% 100%, 0% 50%, 25.25% 0%, 75% 0%);
-     }
+    }
 }
 
-.information{
+.hive {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    width: 256px;
+    height: 392px;
+
+    .container {
+        position: relative;
+        height: 392px;
+
+        .corps{
+            transition: 0.2s;
+        }
+
+        .plancher {
+            position: absolute;
+            bottom: 0%;
+
+            transition: 0.2s;
+        }
+
+        .hausse-bas {
+            position: absolute;
+            bottom: 10%;
+
+            transition: 0.2s ease;
+        }
+
+        .corps:nth-child(2) {
+            position: absolute;
+            width: 90%;
+            bottom: 22%;
+            left: -3%;
+        }
+
+        .corps:nth-child(3) {
+            position: absolute;
+            width: 90%;
+            bottom: 20%;
+            left: 1%;
+        }
+
+        .corps:nth-child(4) {
+            position: absolute;
+            width: 90%;
+            bottom: 18%;
+            left: 5%;
+        }
+
+        .corps:nth-child(5) {
+            position: absolute;
+            width: 90%;
+            bottom: 17%;
+            left: 9%;
+        }
+
+        .corps:nth-child(6) {
+            position: absolute;
+            width: 90%;
+            bottom: 15%;
+            left: 13%;
+        }
+
+        .corps:nth-child(7) {
+            position: absolute;
+            width: 90%;
+            bottom: 13%;
+            left: 17%;
+        }
+
+        .couvre-bas {
+            position: absolute;
+            bottom: 33%;
+
+            transition: 0.2s ease;
+        }
+
+        .hausse-haut {
+            position: absolute;
+            bottom: 37%;
+
+            transition: 0.2s ease;
+        }
+
+        .corps:nth-child(10) {
+            position: absolute;
+            width: 90%;
+            bottom: 50%;
+            left: -3%;
+        }
+
+        .corps:nth-child(11) {
+            position: absolute;
+            width: 90%;
+            bottom: 48%;
+            left: 1%;
+        }
+
+        .corps:nth-child(12) {
+            position: absolute;
+            width: 90%;
+            bottom: 46%;
+            left: 5%;
+        }
+
+        .corps:nth-child(13) {
+            position: absolute;
+            width: 90%;
+            bottom: 44%;
+            left: 9%;
+        }
+
+        .corps:nth-child(14) {
+            position: absolute;
+            width: 90%;
+            bottom: 42%;
+            left: 13%;
+        }
+
+        .corps:nth-child(15) {
+            position: absolute;
+            width: 90%;
+            bottom: 40%;
+            left: 17%;
+        }
+
+        .couvre-haut {
+            position: absolute;
+            bottom: 60%;
+
+            transition: 0.2s ease;
+        }
+
+        .toit {
+            position: absolute;
+            bottom: 65%;
+
+            transition: 0.2s ease;
+        }
+    }
+
+    .container>div{
+        transform: translateY(-32px);
+        opacity: 0;
+    }
+
+    .container>div.active{
+    opacity: 1;
+    transform: translateY(0);
+}
+}
+
+.information {
     position: fixed;
     width: 20vw;
     right: 0%;
@@ -88,15 +242,13 @@ form {
     transition: 0.2s ease;
 }
 
-.information.slide{
-        transform: translateX(-25%) scaleY(0);
+.information.slide {
+    transform: translateX(-25%) scaleY(0);
 }
 
-.information.slide.scale{
+.information.slide.scale {
     transform: translateX(-25%) scaleY(1);
 }
-
-
 
 @font-face {
     font-family: inter;
