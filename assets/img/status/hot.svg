@@ -1,0 +1,30 @@
+<svg width="272" height="239" viewBox="0 0 272 239" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#stroke0_1_31" fill="#EEEE38" fill-opacity="0.92"/>
+<mask id="stroke1_1_31" fill="white">
+<use xlink:href="#stroke0_1_31"/>
+</mask>
+<path d="M74 205H198C206.837 205 214 197.837 214 189V157C214 148.163 206.837 141 198 141H74C65.1634 141 58 148.163 58 157V189C58 197.837 65.1634 205 74 205Z" stroke-width="8" stroke="#EA762D" mask="url(#stroke1_1_31)"/>
+<rect x="67" y="89" width="137" height="47" rx="14" fill="#EEEE38" fill-opacity="0.92" stroke-width="4" stroke="#EA762D"/>
+<rect x="80" y="35" width="111" height="47" rx="14" fill="#EEEE38" fill-opacity="0.92" stroke-width="4" stroke="#EA762D"/>
+<use xlink:href="#stroke2_1_31" fill="#1E1E1E"/>
+<mask id="stroke3_1_31" fill="white">
+<use xlink:href="#stroke2_1_31"/>
+</mask>
+<path d="M123 198H149C150.105 198 151 197.105 151 196V178C151 169.716 144.284 163 136 163C127.716 163 121 169.716 121 178V196C121 197.105 121.895 198 123 198Z" stroke-width="4" stroke="#732C2C" mask="url(#stroke3_1_31)"/>
+<use xlink:href="#stroke4_1_31" fill="#E6AC2C"/>
+<mask id="stroke5_1_31" fill="white">
+<use xlink:href="#stroke4_1_31"/>
+</mask>
+<path d="M108.125 109C108.125 112.59 105.215 115.5 101.625 115.5C98.0356 115.5 95.1255 112.59 95.1255 109C94.1255 97 99.3618 88 101.625 88C103.889 88 109.125 100 108.125 109Z" stroke-width="4" stroke="#EA752D" mask="url(#stroke5_1_31)"/>
+<use xlink:href="#stroke6_1_31" fill="#E6AC2C"/>
+<mask id="stroke7_1_31" fill="white">
+<use xlink:href="#stroke6_1_31"/>
+</mask>
+<path d="M186.125 164C186.125 167.59 183.215 170.5 179.625 170.5C176.036 170.5 173.125 167.59 173.125 164C172.125 152 177.362 143 179.625 143C181.889 143 187.125 155 186.125 164Z" stroke-width="4" stroke="#EA752D" mask="url(#stroke7_1_31)"/>
+<defs>
+<path id="stroke0_1_31" d="M58 157C58 148.163 65.1634 141 74 141H198C206.837 141 214 148.163 214 157V189C214 197.837 206.837 205 198 205H74C65.1634 205 58 197.837 58 189V157Z"/>
+<path id="stroke2_1_31" d="M121 178C121 169.716 127.716 163 136 163C144.284 163 151 169.716 151 178V196C151 197.105 150.105 198 149 198H123C121.895 198 121 197.105 121 196V178Z"/>
+<path id="stroke4_1_31" d="M101.625 115.5C105.215 115.5 108.125 112.59 108.125 109C109.125 100 103.889 88 101.625 88C99.3618 88 94.1255 97 95.1255 109C95.1255 112.59 98.0356 115.5 101.625 115.5Z"/>
+<path id="stroke6_1_31" d="M179.625 170.5C183.215 170.5 186.125 167.59 186.125 164C187.125 155 181.889 143 179.625 143C177.362 143 172.125 152 173.125 164C173.125 167.59 176.036 170.5 179.625 170.5Z"/>
+</defs>
+</svg>

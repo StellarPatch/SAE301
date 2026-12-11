@@ -1,6 +1,19 @@
 const info = document.querySelector("#infoIcone");
 var bool = true;
-var timer = 0;
+var timer = 500;
+
+setTimeout(() => {
+    document.querySelector("body").classList.add("active");
+    document.querySelector("form").classList.add("active");
+}, timer);
+
+document.querySelectorAll(".hive>.container>div").forEach(e => {
+    setTimeout(() => {
+        e.classList.add("active");
+    }, timer);
+
+    timer += 100;
+});;
 
 info.addEventListener("click", displayInfo);
 
@@ -23,11 +36,3 @@ function displayInfo() {
         bool = true;
     }
 }
-
-document.querySelectorAll(".hive>.container>div").forEach(e => {
-    setTimeout(() => {
-        e.classList.add("active");
-    }, timer);
-
-    timer += 100;
-});;

@@ -1,0 +1,28 @@
+<svg width="272" height="239" viewBox="0 0 272 239" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#stroke0_1_21" fill="#EEEE38" fill-opacity="0.92"/>
+<mask id="stroke1_1_21" fill="white">
+<use xlink:href="#stroke0_1_21"/>
+</mask>
+<path d="M74 205H198C206.837 205 214 197.837 214 189V157C214 148.163 206.837 141 198 141H74C65.1634 141 58 148.163 58 157V189C58 197.837 65.1634 205 74 205Z" stroke-width="8" stroke="#2DE4EA" mask="url(#stroke1_1_21)"/>
+<rect x="67" y="89" width="137" height="47" rx="14" fill="#EEEE38" fill-opacity="0.92" stroke-width="4" stroke="#2DE4EA"/>
+<rect x="80" y="35" width="111" height="47" rx="14" fill="#EEEE38" fill-opacity="0.92" stroke-width="4" stroke="#2DE4EA"/>
+<use xlink:href="#stroke2_1_21" fill="#1E1E1E"/>
+<mask id="stroke3_1_21" fill="white">
+<use xlink:href="#stroke2_1_21"/>
+</mask>
+<path d="M123 198H149C150.105 198 151 197.105 151 196V178C151 169.716 144.284 163 136 163C127.716 163 121 169.716 121 178V196C121 197.105 121.895 198 123 198Z" stroke-width="4" stroke="#732C2C" mask="url(#stroke3_1_21)"/>
+<path d="M180.5 121L173.139 89.5L187.861 89.5L180.5 121Z" fill="#ADF0F3"/>
+<mask id="stroke4_1_21" fill="white">
+<path d="M180.5 121L173.139 89.5L187.861 89.5L180.5 121Z"/>
+</mask>
+<path d="M180.5 121L173.139 89.5L187.861 89.5L180.5 121Z" stroke-width="4" stroke="#2DE4EA" mask="url(#stroke4_1_21)"/>
+<path d="M90.5 176L83.1388 144.5L97.8612 144.5L90.5 176Z" fill="#ADF0F3"/>
+<mask id="stroke5_1_21" fill="white">
+<path d="M90.5 176L83.1388 144.5L97.8612 144.5L90.5 176Z"/>
+</mask>
+<path d="M90.5 176L83.1388 144.5L97.8612 144.5L90.5 176Z" stroke-width="4" stroke="#2DE4EA" mask="url(#stroke5_1_21)"/>
+<defs>
+<path id="stroke0_1_21" d="M58 157C58 148.163 65.1634 141 74 141H198C206.837 141 214 148.163 214 157V189C214 197.837 206.837 205 198 205H74C65.1634 205 58 197.837 58 189V157Z"/>
+<path id="stroke2_1_21" d="M121 178C121 169.716 127.716 163 136 163C144.284 163 151 169.716 151 178V196C151 197.105 150.105 198 149 198H123C121.895 198 121 197.105 121 196V178Z"/>
+</defs>
+</svg>

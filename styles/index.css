@@ -7,6 +7,15 @@
 body {
     margin: 0px;
     background: url("../assets/img/background.svg"),
+        var(--white-bg-color);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    transition: background 2s;
+}
+
+body.active {
+    background: url("../assets/img/background.svg"),
         var(--primary-bg-color);
     background-size: cover;
     background-repeat: no-repeat;
@@ -43,6 +52,9 @@ form {
     flex-direction: column;
     gap: 16px;
 
+    transform: translateY(256px);
+    transition: 0.5s ease;
+
     input {
         cursor: pointer;
     }
@@ -70,7 +82,16 @@ form {
         border: 1px solid black;
         padding: 8px;
         clip-path: polygon(100% 50%, 75% 100%, 25.25% 100%, 0% 50%, 25.25% 0%, 75% 0%);
+        transition: 0.2s ease;
     }
+
+    input[type=submit]:hover{
+        transform: scale(1.1);
+    }
+}
+
+form.active {
+    transform: translate(0);
 }
 
 .hive {
@@ -84,7 +105,7 @@ form {
         position: relative;
         height: 392px;
 
-        .corps{
+        .corps {
             transition: 0.2s;
         }
 
@@ -215,15 +236,16 @@ form {
         }
     }
 
-    .container>div{
+    .container>div {
         transform: translateY(-32px);
         opacity: 0;
     }
 
-    .container>div.active{
-    opacity: 1;
-    transform: translateY(0);
-}
+    .container>div.active {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    
 }
 
 .information {
@@ -257,6 +279,22 @@ form {
 
 @media (max-width: 620px) {
     body {
-        background-color: lightblue;
+        background: url("../assets/img/backgroundMobile.svg"),
+            var(--white-bg-color);
+    }
+
+    body.active {
+        background: url("../assets/img/backgroundMobile.svg"),
+            var(--primary-bg-color);
+    }
+
+    .information {
+        width: 60vw;
+        right: 0%;
+        top: 148px;
+    }
+
+    .hive {
+        display: none;
     }
 }

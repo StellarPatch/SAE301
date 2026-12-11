@@ -1,0 +1,29 @@
+<svg width="37" height="148" viewBox="0 0 37 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_80_222)">
+<path d="M0 129.5L9.25 113.479H27.75L37 129.5L27.75 145.521H9.25L0 129.5Z" fill="#F6FF00"/>
+<mask id="stroke0_80_222" fill="white">
+<path d="M0 129.5L9.25 113.479H27.75L37 129.5L27.75 145.521H9.25L0 129.5Z"/>
+</mask>
+<path d="M0 129.5L9.25 113.479H27.75L37 129.5L27.75 145.521H9.25L0 129.5Z" stroke-width="4" stroke="#FF8800" mask="url(#stroke0_80_222)"/>
+<path d="M0 92.5L9.25 76.4785H27.75L37 92.5L27.75 108.521H9.25L0 92.5Z" fill="#F6FF00"/>
+<mask id="stroke1_80_222" fill="white">
+<path d="M0 92.5L9.25 76.4785H27.75L37 92.5L27.75 108.521H9.25L0 92.5Z"/>
+</mask>
+<path d="M0 92.5L9.25 76.4785H27.75L37 92.5L27.75 108.521H9.25L0 92.5Z" stroke-width="4" stroke="#FF8800" mask="url(#stroke1_80_222)"/>
+<path d="M0 55.5L9.25 39.4785L27.75 39.4785L37 55.5L27.75 71.5215H9.25L0 55.5Z" fill="#F6FF00"/>
+<mask id="stroke2_80_222" fill="white">
+<path d="M0 55.5L9.25 39.4785L27.75 39.4785L37 55.5L27.75 71.5215H9.25L0 55.5Z"/>
+</mask>
+<path d="M0 55.5L9.25 39.4785L27.75 39.4785L37 55.5L27.75 71.5215H9.25L0 55.5Z" stroke-width="4" stroke="#FF8800" mask="url(#stroke2_80_222)"/>
+<path d="M0 18.5L9.25 2.47853L27.75 2.47853L37 18.5L27.75 34.5215H9.25L0 18.5Z" fill="#F6FF00"/>
+<mask id="stroke3_80_222" fill="white">
+<path d="M0 18.5L9.25 2.47853L27.75 2.47853L37 18.5L27.75 34.5215H9.25L0 18.5Z"/>
+</mask>
+<path d="M0 18.5L9.25 2.47853L27.75 2.47853L37 18.5L27.75 34.5215H9.25L0 18.5Z" stroke-width="4" stroke="#FF8800" mask="url(#stroke3_80_222)"/>
+</g>
+<defs>
+<clipPath id="clip0_80_222">
+<rect width="148" height="37" fill="white" transform="matrix(0 -1 1 0 0 148)"/>
+</clipPath>
+</defs>
+</svg>
